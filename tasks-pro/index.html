@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مكتب أمن الطرقات - نظام الماسية</title>
+    
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- التنسيقات -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- إعدادات Tailwind -->
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Cairo', 'sans-serif'],
+              mono: ['Roboto', 'monospace'],
+            },
+            colors: {
+              glass: {
+                100: 'rgba(255, 255, 255, 0.1)',
+                200: 'rgba(255, 255, 255, 0.2)',
+                border: 'rgba(255, 255, 255, 0.5)',
+              }
+            },
+            animation: {
+                'fade-in': 'fadeIn 0.5s ease-out',
+                'slide-in-bottom': 'slideInBottom 0.5s ease-out',
+                'slide-in-left': 'slideInLeft 0.5s ease-out',
+                'shake': 'shake 0.3s ease-in-out',
+            },
+            keyframes: {
+                fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+                slideInBottom: { '0%': { transform: 'translateY(20px)', opacity: '0' }, '100%': { transform: 'translateY(0)', opacity: '1' } },
+                slideInLeft: { '0%': { transform: 'translateX(-20px)', opacity: '0' }, '100%': { transform: 'translateX(0)', opacity: '1' } },
+                shake: { '0%, 100%': { transform: 'translateX(0)' }, '25%': { transform: 'translateX(5px)' }, '75%': { transform: 'translateX(-5px)' } }
+            }
+          },
+        },
+      }
+    </script>
+    
+    <!-- المترجم Babel -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body class="text-slate-800 dark:text-slate-100 overflow-hidden h-screen w-screen bg-slate-100 dark:bg-[#0f0f11]">
+    
+    <div id="root"></div>
+
+    <!-- استدعاء ملف التطبيق -->
+    <script type="text/babel" data-presets="react" src="js/app.js"></script>
+</body>
+</html>
